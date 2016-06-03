@@ -17,6 +17,9 @@ Wrong credentials provided to release this collection
 #####422 Unprocessable Entity
 Collection can not be released due to validation errors such as: collection has been already released or withdrawn;
 
+#####405 Method not supported (private mode only)
+If the imeji Instance runs in a private mode, no release or discard of objects is allowed.
+
 ####Example request
 
       ` curl --user admin:admin \`
