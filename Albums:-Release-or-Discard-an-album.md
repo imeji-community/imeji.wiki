@@ -25,15 +25,15 @@ Wrong credentials provided to release/discard this album
 * For released Albums: Album can not be released due to validation errors such as: album has been already released or withdrawn; album has not items;
 * For discarded Albums: Album can not be discarded due to validation errors such as: album has been already discarded;
 
+#####405 Method not supported (private mode only)
+If the imeji Instance runs in a private mode, no release or discard of objects is allowed.
+
 ####Example request: _release_
 
 `       curl --user admin:admin \`
            `--request PUT \`
            `https://<baseurl>/albums/YgzeK4cLp5LTpA_9/release`
       
-#####405 Method not supported (private mode only)
-If the imeji Instance runs in a private mode, no release or discard of objects is allowed.
-
 ####Example request: _discard_
 
 `       curl --user admin:admin \`
