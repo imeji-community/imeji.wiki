@@ -20,7 +20,9 @@ how to authenticate REST API requests and optionally, get new/invalidate an API 
 
      <base-url>/rest/
 
+#REST API Response codes (larger diagram) 
 
+![](http://imeji.org/wp-content/uploads/2016/06/IMEJI_API_v1_HTTP_Response_Codes_v3.png)
 
 #Versioning Strategy
 
