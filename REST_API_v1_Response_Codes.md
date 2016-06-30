@@ -1,0 +1,1 @@
+![](http://imeji.org/wp-content/uploads/2016/06/IMEJI_API_v1_HTTP_Response_Codes_v3.png)
