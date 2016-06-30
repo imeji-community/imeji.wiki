@@ -12,20 +12,17 @@ Retrieve imeji instance storage properties
 ## [Authentication] (https://github.com/imeji-community/imeji/wiki/E_Authentication)
 how to authenticate REST API requests and optionally, get new/invalidate an API Key to authenticate against your imeji REST/API
 
-#V1 REST API Basepath
+##REST API Response codes 
+[View or download the diagram (3,5MB)](https://github.com/imeji-community/imeji/wiki/REST_API_v1_Response_Codes)
 
+
+#V1 REST API Basepath
      <base-url>/rest/v1/ 
 
 #REST API Basepath (latest version)
-
      <base-url>/rest/
 
-#REST API Response codes (larger diagram) 
-
-![](http://imeji.org/wp-content/uploads/2016/06/IMEJI_API_v1_HTTP_Response_Codes_v3.png)
-
 #Versioning Strategy
-
 Present imeji API versioning strategy is as follows:
 * only one version of imeji API will be supported at a time
 * non compatible version releases will have to increase the version number (e.g. to v2, v3 etc.) 
