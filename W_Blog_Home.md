@@ -15,4 +15,4 @@ _imeji_ software originated in March 2012 from the [Max Planck Digital Library](
 We are open to everyone who wants to get involved and contribute to the imeji development.
 
 
-## [Features](Features)
+## [Features](W_Blog_Features)
