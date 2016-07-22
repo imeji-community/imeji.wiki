@@ -1,0 +1,15 @@
+# Home
+
+**_imeji_ creates citable research assets by describing, enriching, sharing, exposing, linking and archiving data**
+
+* ![imeji_opening_can](/wp-content/uploads/2014/11/imeji_opening_can-378x450.png)
+* **Describe** Describe your data resources by non-restrictive metadata, with schemas as simple as your like or as complex as needed. 
+* **Identify** Resources have a unique identifier and therefore can be referenced in publications or reused for other purposes. 
+* **Organize** Large collections of resources can be organized in different albums to focus special items of interest.
+* **Enrich** With valuable information (technical metadata, tags, provenance, user-defined metadata). 
+* **Share** With users, groups or publicly. 
+* **Integrate** The [REST API version 1.0](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1) is out! Follow the developments on GitHub. 
+
+_imeji_ software originated in March 2012 from the [Max Planck Digital Library](http://mpdl.mpg.de/), the [Institute of Art and Visual History](http://www.kunstgeschichte.hu-berlin.de/) of the Humboldt-Universität zu Berlin and the [Konrad Zuse Internet Archive](http://zuse.zib.de) of Freie Universität Berlin. 
+
+We are open to everyone who wants to get involved and contribute to the imeji development.
