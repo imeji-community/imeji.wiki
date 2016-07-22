@@ -68,7 +68,7 @@ Select what you want to search (items, collections, or albums) and enter you que
 _Note: At present, advanced search is working only for items. _ To use the advanced search, first select a metadata profile. Now you can:
  
 * Select a metadata and enter a search value
-* Add new metadata with search values and combine them  with boolean operator ([more details](https://github.com/imeji-community/imeji/wiki/Features/search))
+* Add new metadata with search values and combine them  with boolean operator ([more details](https://github.com/imeji-community/imeji/wiki/Features/searchFeature))
 * Restrict the search to one specific collection
 * Select what file types you are looking for
 
