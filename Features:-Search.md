@@ -1,5 +1,3 @@
-# Search
-
 ## Simple search
  
     q=searchvalue
@@ -52,3 +50,5 @@ Search indexes are represented in the query template by symbol: _index_ They are
   * To view only the metadata indexes for one collection 
     
         imeji_url/export?format=explain&type=metadata&q=col=="collection_uri"
+
+## Back to [[Features]]
