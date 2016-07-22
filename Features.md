@@ -31,11 +31,11 @@ imeji allows you to upload files...
 
 #### Ingest metadata
 
-For the integration or migration of already existing data, imeji offers the ingest functionality (only available for admin user). Detailed description can be found [here](https://github.com/imeji-community/imeji/wiki/W_Blog_Features_ingest). 
+For the integration or migration of already existing data, imeji offers the ingest functionality (only available for admin user). Detailed description can be found [here](https://github.com/imeji-community/imeji/wiki/Features: ingest). 
 
 #### Rest API
 
-In addition, imeji provides a powerful Rest API which can be used to create, update and delete all kind of imeji resources. Further details are available [here](https://github.com/imeji-community/imeji/wiki/W_Blog_Features_integrate). 
+In addition, imeji provides a powerful Rest API which can be used to create, update and delete all kind of imeji resources. Further details are available [here](https://github.com/imeji-community/imeji/wiki/Features: integrate). 
 
 ### Browse
 
@@ -68,7 +68,7 @@ Select what you want to search (items, collections, or albums) and enter you que
 _Note: At present, advanced search is working only for items. _ To use the advanced search, first select a metadata profile. Now you can:
  
 * Select a metadata and enter a search value
-* Add new metadata with search values and combine them  with boolean operator ([more details](https://github.com/imeji-community/imeji/wiki/W_Blog_Features_search))
+* Add new metadata with search values and combine them  with boolean operator ([more details](https://github.com/imeji-community/imeji/wiki/Features: search))
 * Restrict the search to one specific collection
 * Select what file types you are looking for
 
@@ -130,7 +130,7 @@ To share data with other user (or with user groups), imeji offers 3 mechanisms:
 * Share Item
 * Share Album
 
-For more informations about the possible roles offered by sharing data, go to the [detailed documentation](https://github.com/imeji-community/imeji/wiki/W_Blog_Features_rights-management). 
+For more informations about the possible roles offered by sharing data, go to the [detailed documentation](https://github.com/imeji-community/imeji/wiki/Features: rights-management). 
 
 ### Users
 
