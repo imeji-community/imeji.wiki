@@ -6,7 +6,7 @@
 The offline imeji backup ist most complete and should be performed on a non-running imeji instance. This procedure will describe only the backup of imeji data (not the Elasticsearch) 
 
   1. Stop imeji application server (see [Install: Stop imeji](https://github.com/imeji-community/imeji/wiki/Install#stop-imeji))
-  2. Copy all files from directories specified in [imeji.properties](/install/properties/) for 'imeji.tdb.path' (Jena TDB data) and 'imeji.storage.path' (actual uploaded files) to your backup location (tar, zip data in the backup location if preferred)
+  2. Copy all files from directories specified in [imeji.properties](https://github.com/imeji-community/imeji/wiki/Install#properties) for 'imeji.tdb.path' (Jena TDB data) and 'imeji.storage.path' (actual uploaded files) to your backup location (tar, zip data in the backup location if preferred)
   3. Start imeji application server (see [Install: Start imeji](https://github.com/imeji-community/imeji/wiki/Install#start-imeji))
 We also provide a **bash script** which you may adapt to your needs schedule its execution as preferred. Check our [sources on GitHub](https://github.com/imeji-community/imeji/blob/develop/src/main/resources/scripts/imeji.sh). 
 
