@@ -134,4 +134,11 @@ You can specify these parameters in:
 
 ### Page Compression
 
-  * We recommend to enable compression of html pages.
+* We recommend to enable compression of html pages.
+   * Tomcat: edit the server.xml file with:
+<pre>
+<Connector URIEncoding="UTF-8" connectionTimeout="20000" port="8080" 
+           protocol="HTTP/1.1" redirectPort="8443"
+           compression="on" 
+           compressableMimeType="text/html,text/xml,text/plain,text/css,application/x-javascript,application/xml,application/javascript,application/json,application/xhtml+xml"/>
+</pre>
