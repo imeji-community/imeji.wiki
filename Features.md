@@ -31,7 +31,7 @@ imeji allows you to upload files...
 
 #### Ingest metadata
 
-For the integration or migration of already existing data, imeji offers the ingest functionality (only available for admin user). Detailed description can be found [here](https://github.com/imeji-community/imeji/wiki/Features: ingest). 
+For the integration or migration of already existing data, imeji offers the ingest functionality (only available for admin user). Detailed description can be found [here](https://github.com/imeji-community/imeji/wiki/Features#ingest-metadata). 
 
 #### Rest API
 
