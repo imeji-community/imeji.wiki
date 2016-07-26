@@ -1,6 +1,6 @@
-* https://github.com/imeji-community/imeji/wiki/Interfaces#restful-api
-* https://github.com/imeji-community/imeji/wiki/Interfaces#oai-interface
-* https://github.com/imeji-community/imeji/wiki/Interfaces#sitemap
+* [RESTful API](https://github.com/imeji-community/imeji/wiki/Interfaces#restful-api)
+* [OAI PMH](https://github.com/imeji-community/imeji/wiki/Interfaces#oai-interface)
+* [Sitemap](https://github.com/imeji-community/imeji/wiki/Interfaces#sitemap)
 
 ## RESTful API
 
