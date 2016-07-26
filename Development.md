@@ -109,4 +109,4 @@ _**Note**: jRebel is free for open source development. Ask for a license at <htt
 
 ### Install imeji under Arch Linux
 
-A manual can be found [here](/Install-imeji-under-Arch-Linux).
+A manual can be found [here](https://github.com/imeji-community/imeji/wiki/Install-imeji-under-Arch-Linux).
