@@ -9,7 +9,7 @@ To share a collection, use the _action_ menu and select _Share collection_. You 
 
 You can then define the roles you want to assign according to figure below. This roles can be changed afterwards by every user with the _admin_ role for this collection. 
 
-![Imeji_Release_2 0_Rechtemanagement_Bild1](/wp-content/uploads/2014/06/Imeji_Release_2-0_Rechtemanagement_Bild1-1024x736.png)
+![Imeji_Release_2 0_Rechtemanagement_Bild1](https://github.com/imeji-community/community-blog/blob/master/media-binaries/Imeji_Release_2-0_Rechtemanagement_Bild1-1024x736.png)
 ## Rights Management for an Album
 
 To share an album, use the _action_ menu and select _Share album_. You can choose between: 
@@ -19,7 +19,7 @@ To share an album, use the _action_ menu and select _Share album_. You can choos
 
 You can then define the roles you want to assign according to figure below. This roles can be changed afterwards by every user with the _admin_ role for this album. **Note**: To share an album doesn't mean to share the item of the album. To view an item, a user must have the _read_ role for this item or for its collection. 
 
-![Imeji_Release_2 0_Rechtemanagement_Bild2](/wp-content/uploads/2014/06/Imeji_Release_2-0_Rechtemanagement_Bild2-1024x912.png)
+![Imeji_Release_2 0_Rechtemanagement_Bild2](https://github.com/imeji-community/community-blog/blob/master/media-binaries/Imeji_Release_2-0_Rechtemanagement_Bild2-1024x912.png)
 
 ##Rights Management for an Item
 
