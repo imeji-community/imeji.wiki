@@ -134,4 +134,4 @@ You can specify these parameters in:
 
 ### Page Compression
 
-  * We recommend to enable compression of html pages. This can be done via:
+  * We recommend to enable compression of html pages.
