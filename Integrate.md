@@ -8,8 +8,6 @@ Imeji can be easily integrated in your diverse data management workflows - no m
   * create your own great clients which manage or display imeji data from within your web pages, applications or Apps
 For this purpose, apart from the web interface of the imeji instance, you may use the **JSON based REST API** or the **pyimeji Python client** to create, edit and upload data. In addition, any Android-based smart device equipped with the **MPDL LabCam **app can become your personal mobile imeji device. _We are continuously improving all of them and would be happy to get your feedback, contributions and support during development and testing. Let us know if you have an integrating package or application to add to this list._
 
-> Note: All links below open in new browser tab
-
 ## REST API
 
 The imeji REST API allows you to create, retrieve, update or delete collections, items, albums or metadata profiles i.e. templates for description of your data. To integrate your applications or data workflows with imeji, this is the right place to start. Before proceeding with any coding activities, you may want to check our [Swagger](http://swagger.io/) documentation and web interface or the [full API documentation](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1) available at imeji community pages on GitHub. To use the REST API you will need a running imeji service (instance). You may use following urls to reach it: 
