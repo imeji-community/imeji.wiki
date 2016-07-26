@@ -2,7 +2,7 @@
 
 **_imeji_ creates citable research assets by describing, enriching, sharing, exposing, linking and archiving data**
 
-* ![imeji_opening_can](/wp-content/uploads/2014/11/imeji_opening_can-378x450.png)
+* ![imeji_opening_can](https://github.com/imeji-community/community-blog/blob/master/media-binaries/imeji_opening_can-378x450.png)
 * **Describe** Describe your data resources by non-restrictive metadata, with schemas as simple as your like or as complex as needed. 
 * **Identify** Resources have a unique identifier and therefore can be referenced in publications or reused for other purposes. 
 * **Organize** Large collections of resources can be organized in different albums to focus special items of interest.
