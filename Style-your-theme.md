@@ -88,7 +88,7 @@ To offers a dynamic and cross-browser style, imeji uses mostly “em” or perce
 
 ### Child-Theme
 
-If you have questions for a child theme please take a look at the edmond folder. Edmond is an imeji instance and uses the default stylesheets with their own config files. If you have still questions after the look please [contact us](/community/support/) . 
+If you have questions for a child theme please take a look at the edmond folder. Edmond is an imeji instance and uses the default stylesheets with their own config files.
 
 ### Compile the Compass project
 
