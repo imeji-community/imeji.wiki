@@ -16,6 +16,7 @@ RDF export interface for the imeji application. **Parameter:** format, type, q, 
   * type: Type of item (image, collection, album, mdprofile)
   * q: The query
   * n: The offset
+
 **Example:** [http://demo.imeji.org/imeji/export?format=rdf&type=image&n=10000&col=14](http://demo.imeji.org/imeji/export?format=rdf&type=image&n=10000&col=14)
 
 ## OAI Interface
