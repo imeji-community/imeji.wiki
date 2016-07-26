@@ -7,11 +7,11 @@ As a Java software, imeji works on all operating system where Java is installed.
 imeji supports Java 8, to set it up: 
 
   * [Download Java Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-  * [Set JAVA_OPTS](/install/server-setup/#Java_Virtual_Machine_settings)
-_Notes: _
+  * [Set JAVA_OPTS](https://github.com/imeji-community/imeji/wiki/Server-setup#Java_Virtual_Machine_settings)
 
-  * _Java 6 is not supported anymore from imeji 2.0.0.0 version, Java 7 is not supported anymore from imeji 3.4.0.0 version._
-  * _We have a report that [OpenJDK](http://openjdk.java.net/) seems to be working just fine as well, see the [installation instructions](http://openjdk.java.net/install/) and follow the instructions for JDK8._
+_Notes: _
+     * _Java 6 is not supported anymore from imeji 2.0.0.0 version, Java 7 is not supported anymore from imeji 3.4.0.0 version._
+     * _We have a report that [OpenJDK](http://openjdk.java.net/) seems to be working just fine as well, see the [installation instructions](http://openjdk.java.net/install/) and follow the instructions for JDK8._
 
 ## Install Tomcat
 
