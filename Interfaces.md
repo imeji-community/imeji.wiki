@@ -1,3 +1,7 @@
+* https://github.com/imeji-community/imeji/wiki/Interfaces#restful-api
+* https://github.com/imeji-community/imeji/wiki/Interfaces#oai-interface
+* https://github.com/imeji-community/imeji/wiki/Interfaces#sitemap
+
 ## RESTful API
 
 RESTful interface to use imeji in different ways (since imeji 3.0.0.0) Documentation: [in github wiki](https://github.com/imeji-community/imeji/wiki) **Examples:** [Swagger demonstrator](http://demo.imeji.org/imeji/rest-doc/index.html)
