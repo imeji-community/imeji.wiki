@@ -35,7 +35,7 @@ For the integration or migration of already existing data, imeji offers the inge
 
 #### Rest API
 
-In addition, imeji provides a powerful Rest API which can be used to create, update and delete all kind of imeji resources. Further details are available [here](https://github.com/imeji-community/imeji/wiki/Features: integrate). 
+In addition, imeji provides a powerful Rest API which can be used to create, update and delete all kind of imeji resources. Further details are available [here](https://github.com/imeji-community/imeji/wiki/Integrate). 
 
 ### Browse
 
