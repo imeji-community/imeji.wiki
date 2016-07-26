@@ -73,7 +73,7 @@ Beim ersten Ausführen werden automatisch Abhängigkeiten bereitgestellt. Das ka
      </multipart-config>
      </servlet>
 
-(Danach: Tomcat neustarten!) Aber: Noch geht imeji nicht. Die [Properties ](/install/properties/)müssen heruntergeladen, überarbeitet und an Ort und Stelle kopiert werden. 
+(Danach: Tomcat neustarten!) Aber: Noch geht imeji nicht. Die [Properties ](https://github.com/imeji-community/imeji/wiki/Install#properties)müssen heruntergeladen, überarbeitet und an Ort und Stelle kopiert werden. 
     
     
      $ cd $HOME
