@@ -11,7 +11,7 @@ For this purpose, apart from the web interface of the imeji instance, you may 
 
 ## REST API
 
-The imeji REST API allows you to create, retrieve, update or delete collections, items, albums or metadata profiles i.e. templates for description of your data. To integrate your applications or data workflows with imeji, this is the right place to start. Before proceeding with any coding activities, you may want to check our [Swagger](http://swagger.io/) documentation and web interface or the [full API documentation](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1) available at imeji community pages on GitHub. To use the REST API you will need a running imeji service (instance). You may use following urls to reach it: 
+The imeji REST API allows you to create, retrieve, update or delete collections, items, albums or metadata profiles i.e. templates for description of your data. To integrate your applications or data workflows with imeji, this is the right place to start. Before proceeding with any coding activities, you may want to check our [Swagger](http://swagger.io/) documentation and web interface or the [full API documentation](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1). To use the REST API you will need a running imeji service (instance). You may use following urls to reach it: 
 
 > Note: replace 'demo.imeji.org' below with the domain of the imeji service you want to use
 
