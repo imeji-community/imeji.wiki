@@ -17,3 +17,9 @@ We are open to everyone who wants to get involved and contribute to the imeji de
 
 
 ## [Features](Features)
+## [Imeji REST API v1](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1)
+## [Style your theme](https://github.com/imeji-community/imeji/wiki/Style-your-theme)
+## [Interfaces](https://github.com/imeji-community/imeji/wiki/Interfaces)
+## [Search](https://github.com/imeji-community/imeji/wiki/Features:-Search)
+## [Storage](https://github.com/imeji-community/imeji/wiki/Storage)
+## [Data Model](https://github.com/imeji-community/imeji/wiki/Data-model)
