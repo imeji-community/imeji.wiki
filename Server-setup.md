@@ -89,18 +89,18 @@ For special http settings, such as changing the default port configuration, URL 
 imeji uses <http://www.imagemagick.org/> (from imeji version 1.3.0.0) to support more various formats e.g. images, videos and audio formats. Therefore we strongly recommend to install it: 
 
   * Follow the installation instructions according to your operating system
-  * Set the ImageMagick properties in [imeji.properties](/?page_id=266)
+  * Set the ImageMagick properties in [imeji.properties](https://github.com/imeji-community/imeji/blob/develop/src/main/resources/imeji.properties)
 
 ## (Optional) CoNE service - install your own or use existing CoNE service
 
 The Max Planck Digital Library (MPDL)  provides a [Control of Named Entities Service](http://pubman.mpdl.mpg.de/cone/),  which is a home to several controlled vocabularies, publicly available for reuse. You may use these vocabularies during the definition of your metadata fields. During item editing, values will be autosuggested from the selected vocabulary and selected value will be set as a metadata value. To **install your own CoNE service** on your server, see <http://colab.mpdl.mpg.de/mediawiki/CoNE:Installation> To **use the existing MPDL CoNE service** edit the following property files as follows: 
 
-  * In [imeji.properties](/?page_id=266) :
+  * In [imeji.properties](https://github.com/imeji-community/imeji/blob/develop/src/main/resources/imeji.properties) :
 <pre>
    cone.isos639_1.all=http://pubman.mpdl.mpg.de/cone/iso639-1/all
 </pre>
 
-  * all properties in [vocabularies.properties](/install/properties/) (according to what you need, an example for the MPDL CoNE service provided below)
+  * all properties in [vocabularies.properties](http://demo.imeji.org/imeji/file/vocabulary.properties?id=http%3A//demo.imeji.org/imeji/file/1PnoNfALMfDJ5vjB/eb/2e/2f/15-9f8d-4bc8-adbe-51e3d042d359/0/original/706764c2c0c1fd0cb2fa88c414c9392b.properties&download=1) (according to what you need, an example for the MPDL CoNE service provided below)
 
 <pre>
 cone_authors=http://pubman.mpdl.mpg.de/cone/persons/query?format=json&n=10&m=full&q=
