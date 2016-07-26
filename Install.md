@@ -11,7 +11,20 @@ If you are looking for detailed information about releases (including upcoming) 
 
   1. Copy the imeji war file to your server: 
     * Tomcat: Tomcat_home/webapps
-  2. Create, and edit the properties files (as defined here: [imeji properties](/?page_id=266))
+  2. Create, and edit the properties files (see below)
+
+## Properties
+
+The property files must be edited and put in the right folder to install imeji. Currently, there are two properties files:
+
+ 1. Check the [imeji.properties](https://github.com/imeji-community/imeji/blob/develop/src/main/resources/imeji.properties) and adapt them to your environment
+ 2. Download [vocabulary.properties](http://demo.imeji.org/imeji/file/vocabulary.properties?id=http%3A//demo.imeji.org/imeji/file/1PnoNfALMfDJ5vjB/eb/2e/2f/15-9f8d-4bc8-adbe-51e3d042d359/0/original/706764c2c0c1fd0cb2fa88c414c9392b.properties&download=1) (To be installed with [CoNE: Service for Control of Named Entities](http://colab.mpdl.mpg.de/mediawiki/Service_for_Control_of_Named_Entities))
+
+Save  both files in:
+* For JBoss 7: jboss_home/standalone/configuration/
+* For Tomcat 7: tomcat_home/conf
+
+
 
 ## Start imeji
 
