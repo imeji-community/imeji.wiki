@@ -48,25 +48,24 @@ Example for installing elasticsearch 2.0.1. Please, adapt it to your installatio
     /data/elasticsearch-2.0.1/bin/elasticsearch -d
 
 We recommend following configurations in imeji.properties: 
+* if imeji is running standalone (i.e. without separate Elasticsearch cluster):
+<pre>
+   elastic.cluster.name= clustername
+   elastic.cluster.local=true
+   elastic.cluster.data=true
+   elastic.cluster.home= /data/imeji/elastic
+   elastic.analyser = standard
+</pre>
+* (**strongly recommended**) if you installed your own Elasticsearch cluster
+<pre>    
+   elastic.cluster.name= clustername
+   elastic.cluster.local=false
+   elastic.cluster.data=false
+   elastic.cluster.home= /data/imeji/elastic
+   # If ICU Analysis plugin is installed
+   elastic.analyser = ducet_sort
+<pre>
 
-  * if imeji is running standalone (i.e. without separate Elasticsearch cluster):
-    
-    
-    elastic.cluster.name= clustername
-    elastic.cluster.local=true
-    elastic.cluster.data=true
-    elastic.cluster.home= /data/imeji/elastic
-    elastic.analyser = standard
-
-  * (**strongly recommended**) if you installed your own Elasticsearch cluster
-    
-    
-    elastic.cluster.name= clustername
-    elastic.cluster.local=false
-    elastic.cluster.data=false
-    elastic.cluster.home= /data/imeji/elastic
-    # If ICU Analysis plugin is installed
-    elastic.analyser = ducet_sort
 
 For better performance, Elasticsearch cluster might be installed on a separate server than imeji server. 
 
@@ -97,14 +96,20 @@ imeji uses <http://www.imagemagick.org/> (from imeji version 1.3.0.0) to support
 The Max Planck Digital Library (MPDL)  provides a [Control of Named Entities Service](http://pubman.mpdl.mpg.de/cone/),  which is a home to several controlled vocabularies, publicly available for reuse. You may use these vocabularies during the definition of your metadata fields. During item editing, values will be autosuggested from the selected vocabulary and selected value will be set as a metadata value. To **install your own CoNE service** on your server, see <http://colab.mpdl.mpg.de/mediawiki/CoNE:Installation> To **use the existing MPDL CoNE service** edit the following property files as follows: 
 
   * In [imeji.properties](/?page_id=266) :
-    
-    
-    cone.isos639_1.all=http://pubman.mpdl.mpg.de/cone/iso639-1/all
+<pre>
+   cone.isos639_1.all=http://pubman.mpdl.mpg.de/cone/iso639-1/all
+</pre>
 
   * all properties in [vocabularies.properties](/install/properties/) (according to what you need, an example for the MPDL CoNE service provided below)
 
-`cone_authors=http://pubman.mpdl.mpg.de/cone/persons/query?format=json&n=10&m=full&q=` `cone_CreativeCommons_licenses=http://api.creativecommons.org/rest/1.5/simple/chooser?locale=` `cone_journals=http://pubman.mpdl.mpg.de/cone/journals/query?format=json&n=10&m=full&q=` `cone_Languages_(iso639-3)=http://pubman.mpdl.mpg.de/cone/iso639-3/query?format=json&n=10&m=full&q=` `cone_IANA_Mimetypes=http://pubman.mpdl.mpg.de/cone/mimetypes/query?format=json&n=10&m=full&q=` `cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m=full&q=` `google_geo_api=https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=`
-
+<pre>
+cone_authors=http://pubman.mpdl.mpg.de/cone/persons/query?format=json&n=10&m=full&q=
+cone_CreativeCommons_licenses=http://api.creativecommons.org/rest/1.5/simple/chooser?locale=
+cone_journals=http://pubman.mpdl.mpg.de/cone/journals/query?format=json&n=10&m=full&q=` `cone_Languages_(iso639-3)=http://pubman.mpdl.mpg.de/cone/iso639-3/query?format=json&n=10&m=full&q=
+cone_IANA_Mimetypes=http://pubman.mpdl.mpg.de/cone/mimetypes/query?format=json&n=10&m=full&q=
+cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m=full&q=
+google_geo_api=https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=
+</pre>
 To use other existing CoNE service installation, just change the base URL (i.e. `http://pubman.mpdl.mpg.de/cone` to the appropriate value of the CoNE service) 
 
 ## (Optional) Digilib
