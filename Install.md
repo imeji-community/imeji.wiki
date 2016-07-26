@@ -5,7 +5,7 @@ The latest stable version of imeji is always available at this location:
   1. [Download imeji](http://rd.mpdl.mpg.de/nexus/content/groups/public/org/imeji/imeji/) : choose the latest version, and click on the war file (imeji.war)
   2. Rename the file imeji.war
   3. If you are only upgrading to a newer version of imeji, please follow the [migration instructions](/install/migration/)
-If you are looking for detailed information about releases (including upcoming) please refer to the [Release History](/development/scope/). You should [set up a server](http://imeji.org/install/server-setup/) at this point, if you have not already.  
+If you are looking for detailed information about releases (including upcoming) please refer to the [Release History](https://github.com/imeji-community/imeji/wiki/Software-releases). You should [set up a server](http://imeji.org/install/server-setup/) at this point, if you have not already.  
 
 ## Install imeji
 
