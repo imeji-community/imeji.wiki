@@ -15,10 +15,11 @@ _imeji_ software originated in March 2012 from the [Max Planck Digital Library](
 
 We are open to everyone who wants to get involved and contribute to the imeji development.
 
-| Users                                                                    | Developers                                                                             | Administrators     |
-|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------|
-| [Features](Features)                                                     | [Imeji REST API v1](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1) | [Install](Install) |
-| [Search](https://github.com/imeji-community/imeji/wiki/Features:-Search) | [Style your theme](https://github.com/imeji-community/imeji/wiki/Style-your-theme)     | [Migrate](Migration) |
-| [Publications and presentations](Publications)                           | [Interfaces](https://github.com/imeji-community/imeji/wiki/Interfaces)                 |[Backup](Backup-your-imeji-instance)                    |
-|                                                                          | [Storage](https://github.com/imeji-community/imeji/wiki/Storage)                       |                    |
-|                                                                          | [Data Model](https://github.com/imeji-community/imeji/wiki/Data-model)                 |                    |
+| Users                                                                    | Developers                                                                             | Administrators                       |
+|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------|
+| [Features](Features)                                                     | [Imeji REST API v1](https://github.com/imeji-community/imeji/wiki/A_Home-imeji-API-V1) | [Install](Install)                   |
+| [Search](https://github.com/imeji-community/imeji/wiki/Features:-Search) | [Style your theme](https://github.com/imeji-community/imeji/wiki/Style-your-theme)     | [Migrate](Migration)                 |
+| [Publications and presentations](Publications)                           | [Interfaces](https://github.com/imeji-community/imeji/wiki/Interfaces)                 | [Backup](Backup-your-imeji-instance) |
+|                                                                          | [Storage](https://github.com/imeji-community/imeji/wiki/Storage)                       | [Release history](Software-releases) |
+|                                                                          | [Data Model](https://github.com/imeji-community/imeji/wiki/Data-model)                 |                                      |
+|                                                                          | [Integrate](Integrate)                                                                 |                                      |
