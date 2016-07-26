@@ -1,4 +1,3 @@
-
 This guide should helps administrators and developers to create a new theme / style for imeji by editing the default imeji CSS. 
 
 ## Global Information
