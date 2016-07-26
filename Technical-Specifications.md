@@ -1,7 +1,7 @@
 Technical Specifications
   
-* [Style your theme](https://github.com/imeji-community/imeji/wiki/ts_style_theme)
-* [Data Model](https://github.com/imeji-community/imeji/wiki/ts_data_model)
+* [Style your theme](https://github.com/imeji-community/imeji/wiki/Style-your-theme)
+* [Data Model](https://github.com/imeji-community/imeji/wiki/Data-model)
 * [Interfaces](https://github.com/imeji-community/imeji/wiki/ts_interfaces)
 * [Search](https://github.com/imeji-community/imeji/wiki/ts_search)
 * [Storage](https://github.com/imeji-community/imeji/wiki/ts_storage)
