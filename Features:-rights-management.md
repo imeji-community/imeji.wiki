@@ -28,5 +28,3 @@ To share an single item, _ _go to the _detail view_ of the item and select the 
 * Sharing by entering user email (You can enter many emails separated by "," or ";" or a newline)
 * Sharing by selecting a user group to share with (user groups are created by the system administrator)
 * Making the item public
-
-## Back to [[Features]]
