@@ -23,6 +23,7 @@ For news about Imeji and its community, visit the [community blog](http://imeji.
 _imeji_ software originated in March 2012 from the [Max Planck Digital Library](http://mpdl.mpg.de/), the [Institute of Art and Visual History](http://www.kunstgeschichte.hu-berlin.de/) of the Humboldt-Universität zu Berlin and the [Konrad Zuse Internet Archive](http://zuse.zib.de) of Freie Universität Berlin. 
 
 We are open to everyone who wants to get involved and contribute to the imeji development.
+> **For further versions of the _imeji_ software you may also check [the development by the Max Planck Digital Library](https://github.com/MPDL/imeji).**
 
 | Users                                                                    | Developers                                                                             | Administrators                       |
 |--------------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------|
