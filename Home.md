@@ -6,9 +6,6 @@
 For news about Imeji and its community, visit the [community blog](http://imeji.org). With your GitHub account you can sign-in and provide own update. New content is welcome!!!
 
 --->
-
-# Home
-
 **_imeji_ creates citable research assets by describing, enriching, sharing, exposing, linking and archiving data**
 
 ![creates citable research assets by describing, enriching, sharing, exposing, linking and archiving data](https://github.com/imeji-community/community-blog/blob/master/media-binaries/imeji_opening_can-378x450.png)
